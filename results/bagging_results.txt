@@ -1,0 +1,12 @@
+Bagging Results
+Accuracy: 0.9386
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.93      0.90      0.92        42
+           1       0.95      0.96      0.95        72
+
+    accuracy                           0.94       114
+   macro avg       0.94      0.93      0.93       114
+weighted avg       0.94      0.94      0.94       114
